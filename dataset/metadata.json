@@ -1,0 +1,125 @@
+{
+  "source": "OpenStreetMap (https://www.openstreetmap.org)",
+  "license": "ODbL (Open Database License) - https://www.openstreetmap.org/copyright",
+  "osmnx_version": "2.1.2",
+  "networkx_version": "3.6.1",
+  "downloaded_at_utc": "2026-12-02T10:48:36.451222+00:00",
+  "study_area": "Dramaga, Kabupaten Bogor (Kampus IPB Dramaga & sekitarnya), Jawa Barat, Indonesia",
+  "center_point_lat_lon": [
+    -6.5595,
+    106.733
+  ],
+  "dist_meters": 3000,
+  "network_type": "drive",
+  "preprocessing": [
+    "simplify=True (OSMnx topology simplification)",
+    "Largest strongly connected component (strongly=True) agar seluruh pasangan node saling terjangkau pada graf berarah"
+  ],
+  "graph_file": "dramaga_bogor_drive.graphml",
+  "stats": {
+    "raw_nodes": 3613,
+    "raw_edges": 8329,
+    "clean_nodes": 3610,
+    "clean_edges": 8325,
+    "min_edge_length_m": 1.31,
+    "max_edge_length_m": 765.26,
+    "mean_edge_length_m": 65.53,
+    "total_road_length_km": 545.51
+  },
+  "landmarks": {
+    "gerbang_utama_ipb": {
+      "nama": "Gerbang Utama IPB (Bara)",
+      "query_lat": -6.5608,
+      "query_lon": 106.7318,
+      "osm_node_id": 2640807208,
+      "node_lat": -6.561466,
+      "node_lon": 106.7308267
+    },
+    "rektorat_gww_ipb": {
+      "nama": "Rektorat / GWW IPB Dramaga",
+      "query_lat": -6.5593,
+      "query_lon": 106.7261,
+      "osm_node_id": 563688775,
+      "node_lat": -6.5627943,
+      "node_lon": 106.727918
+    },
+    "lsi_fmipa_ipb": {
+      "nama": "Perpustakaan LSI / FMIPA IPB",
+      "query_lat": -6.5562,
+      "query_lon": 106.7248,
+      "osm_node_id": 8549784610,
+      "node_lat": -6.5545886,
+      "node_lon": 106.7288276
+    },
+    "gerbang_belakang_ipb": {
+      "nama": "Gerbang Belakang IPB (Cangkurawok)",
+      "query_lat": -6.5508,
+      "query_lon": 106.7224,
+      "osm_node_id": 2002078056,
+      "node_lat": -6.5485143,
+      "node_lon": 106.723641
+    },
+    "pasar_dramaga": {
+      "nama": "Pasar / Pertigaan Dramaga",
+      "query_lat": -6.5718,
+      "query_lon": 106.7355,
+      "osm_node_id": 8536034017,
+      "node_lat": -6.5712507,
+      "node_lon": 106.7359399
+    },
+    "rs_medika_dramaga": {
+      "nama": "RS Medika Dramaga",
+      "query_lat": -6.5685,
+      "query_lon": 106.7435,
+      "osm_node_id": 1727054799,
+      "node_lat": -6.5678828,
+      "node_lon": 106.7439613
+    },
+    "situ_gede_cifor": {
+      "nama": "Kawasan CIFOR / Situ Gede",
+      "query_lat": -6.5515,
+      "query_lon": 106.7465,
+      "osm_node_id": 1737512408,
+      "node_lat": -6.5520705,
+      "node_lon": 106.7454423
+    },
+    "terminal_laladon": {
+      "nama": "Terminal Laladon / Bubulak",
+      "query_lat": -6.5724,
+      "query_lon": 106.7525,
+      "osm_node_id": 1710365112,
+      "node_lat": -6.5721885,
+      "node_lon": 106.7523748
+    }
+  },
+  "scenarios": [
+    {
+      "id": "S1",
+      "nama": "Jarak Dekat Internal Kampus (Gerbang Utama IPB -> Rektorat/GWW IPB)",
+      "origin": "gerbang_utama_ipb",
+      "destination": "rektorat_gww_ipb",
+      "karakteristik": "Jarak pendek di dalam kompleks Kampus IPB Dramaga dengan jalur relatif langsung."
+    },
+    {
+      "id": "S2",
+      "nama": "Jarak Menengah Kampus–Koridor Utama (LSI/FMIPA IPB -> Pasar Dramaga)",
+      "origin": "lsi_fmipa_ipb",
+      "destination": "pasar_dramaga",
+      "karakteristik": "Keluar dari jaringan jalan dalam kampus menuju koridor utama Jalan Raya Dramaga."
+    },
+    {
+      "id": "S3",
+      "nama": "Jarak Menengah–Jauh Lintas Kawasan (Cangkurawok -> RS Medika Dramaga)",
+      "origin": "gerbang_belakang_ipb",
+      "destination": "rs_medika_dramaga",
+      "karakteristik": "Melintasi sisi utara-selatan kampus dan jalan penghubung dengan banyak percabangan lokal."
+    },
+    {
+      "id": "S4",
+      "nama": "Jarak Jauh & Kompleks (Cangkurawok -> Terminal Laladon)",
+      "origin": "gerbang_belakang_ipb",
+      "destination": "terminal_laladon",
+      "karakteristik": "Rute panjang barat–timur dengan kontras kuat antara jumlah sisi (hops) dan jarak tempuh (meter)."
+    }
+  ]
+}

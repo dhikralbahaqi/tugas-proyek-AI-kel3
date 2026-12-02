@@ -1,0 +1,17 @@
+Skenario,Rute,Jarak Garis Lurus (m),Algoritma,Jarak Tempuh (m),Selisih vs Optimal (%),Jumlah Sisi (Hops),Node Diekspansi,Waktu (ms)
+S1,Jarak Dekat Internal Kampus (Gerbang Utama IPB -> Rektorat/GWW IPB),353.6,BFS,385.56,0.0,7,75,0.229
+S1,Jarak Dekat Internal Kampus (Gerbang Utama IPB -> Rektorat/GWW IPB),353.6,UCS,385.56,0.0,7,34,0.089
+S1,Jarak Dekat Internal Kampus (Gerbang Utama IPB -> Rektorat/GWW IPB),353.6,GBFS,385.56,0.0,7,13,0.097
+S1,Jarak Dekat Internal Kampus (Gerbang Utama IPB -> Rektorat/GWW IPB),353.6,A*,385.56,0.0,7,8,0.054
+S2,Jarak Menengah Kampus–Koridor Utama (LSI/FMIPA IPB -> Pasar Dramaga),2012.4,BFS,3457.26,19.24,24,444,0.723
+S2,Jarak Menengah Kampus–Koridor Utama (LSI/FMIPA IPB -> Pasar Dramaga),2012.4,UCS,2899.5,0.0,28,532,1.016
+S2,Jarak Menengah Kampus–Koridor Utama (LSI/FMIPA IPB -> Pasar Dramaga),2012.4,GBFS,3994.83,37.78,45,112,0.499
+S2,Jarak Menengah Kampus–Koridor Utama (LSI/FMIPA IPB -> Pasar Dramaga),2012.4,A*,2899.5,0.0,28,60,0.629
+S3,Jarak Menengah–Jauh Lintas Kawasan (Cangkurawok -> RS Medika Dramaga),3110.8,BFS,6937.54,38.15,54,1835,2.517
+S3,Jarak Menengah–Jauh Lintas Kawasan (Cangkurawok -> RS Medika Dramaga),3110.8,UCS,5021.64,0.0,63,1213,2.561
+S3,Jarak Menengah–Jauh Lintas Kawasan (Cangkurawok -> RS Medika Dramaga),3110.8,GBFS,7849.65,56.32,85,296,1.263
+S3,Jarak Menengah–Jauh Lintas Kawasan (Cangkurawok -> RS Medika Dramaga),3110.8,A*,5021.64,0.0,63,615,3.118
+S4,Jarak Jauh & Kompleks (Cangkurawok -> Terminal Laladon),4123.7,BFS,7004.7,28.45,57,2083,4.582
+S4,Jarak Jauh & Kompleks (Cangkurawok -> Terminal Laladon),4123.7,UCS,5453.11,0.0,68,1567,6.665
+S4,Jarak Jauh & Kompleks (Cangkurawok -> Terminal Laladon),4123.7,GBFS,5610.68,2.89,70,97,0.707
+S4,Jarak Jauh & Kompleks (Cangkurawok -> Terminal Laladon),4123.7,A*,5453.11,0.0,68,465,3.448
