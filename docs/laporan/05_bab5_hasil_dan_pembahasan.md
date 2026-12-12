@@ -38,16 +38,25 @@ Seluruh skenario pengujian (S1 hingga S4) telah dijalankan terhadap empat algori
 
 ## 5.2 Visualisasi Grafik Perbandingan dan Peta Rute
 
-Untuk melengkapi evaluasi kuantitatif pada **Tabel 5.1**, dihasilkan tiga kelompok visualisasi langsung dari notebook `notebook/topik1_pencarian_rute_osm_dramaga.ipynb`:
+Untuk melengkapi evaluasi kuantitatif pada **Tabel 5.1**, berikut disajikan tiga kelompok visualisasi yang dihasilkan langsung dari eksekusi `notebook/topik1_pencarian_rute_osm_dramaga.ipynb`:
 
-1. *(Sisipkan **Gambar 5.1: Grafik Batang Perbandingan Jarak Tempuh, Jumlah Simpul Diekspansi, dan Waktu Eksekusi pada S1–S4** — output Cell 15 notebook.)*  
-   Grafik ini memperlihatkan secara kontras bahwa batang **UCS** dan **A\*** selalu sejajar pada nilai jarak tempuh minimum, namun batang jumlah simpul yang diekspansi **A\*** jauh lebih rendah dibandingkan **UCS** maupun **BFS** pada seluruh skenario.
+![Gambar 5.1 Grafik Batang Perbandingan Jarak Tempuh, Jumlah Simpul Diekspansi, dan Waktu Eksekusi pada S1–S4](images/gambar_5_1_grafik_perbandingan_metrik.png)
 
-2. *(Sisipkan **Gambar 5.2: Visualisasi Peta Perbandingan Rute Keempat Algoritme pada Skenario S4 (Cangkurawok → Terminal Laladon)** — output Cell 17 notebook.)*  
-   Pada peta S4 terlihat bahwa UCS dan A\* memilih koridor yang sama persis (`5.453,11 m`), sedangkan BFS menyimpang ke ruas jalan dengan jumlah segmen lebih sedikit (`57 hops`) tetapi memutar hingga `7.004,70 m`.
+**Gambar 5.1** *Grafik batang perbandingan jarak tempuh (meter), jumlah simpul yang diekspansi, dan waktu eksekusi (ms) keempat algoritme pada skenario S1–S4.*
 
-3. *(Sisipkan **Gambar 5.3: Visualisasi Peta Perbandingan Rute Keempat Algoritme pada Skenario S3 (Cangkurawok → RS Medika Dramaga)** — output Cell 18 notebook.)*  
-   Pada peta S3 terlihat jelas bagaimana GBFS tertarik ke arah garis lurus menuju RS Medika Dramaga, masuk ke kawasan jalan lokal/berbelok yang tidak langsung terhubung ke koridor utama, lalu terpaksa memutar panjang hingga `7.849,65 m` (`85 hops`).
+Grafik pada **Gambar 5.1** memperlihatkan secara kontras bahwa batang **UCS** dan **A\*** selalu sejajar pada nilai jarak tempuh minimum, namun batang jumlah simpul yang diekspansi **A\*** jauh lebih rendah dibandingkan **UCS** maupun **BFS** pada seluruh skenario.
+
+![Gambar 5.2 Visualisasi Peta Perbandingan Rute Keempat Algoritme pada Skenario S4](images/gambar_5_2_peta_rute_s4.png)
+
+**Gambar 5.2** *Visualisasi perbandingan rute keempat algoritme pada skenario S4 (Gerbang Belakang IPB / Cangkurawok → Terminal Laladon).*
+
+Pada **Gambar 5.2** terlihat bahwa UCS dan A\* memilih koridor yang sama persis (`5.453,11 m`), sedangkan BFS menyimpang ke ruas jalan dengan jumlah segmen lebih sedikit (`57 hops`) tetapi memutar hingga `7.004,70 m`.
+
+![Gambar 5.3 Visualisasi Peta Perbandingan Rute Keempat Algoritme pada Skenario S3](images/gambar_5_3_peta_rute_s3.png)
+
+**Gambar 5.3** *Visualisasi perbandingan rute keempat algoritme pada skenario S3 (Gerbang Belakang IPB / Cangkurawok → RS Medika Dramaga).*
+
+Pada **Gambar 5.3** terlihat jelas bagaimana GBFS tertarik ke arah garis lurus menuju RS Medika Dramaga, masuk ke kawasan jalan lokal/berbelok yang tidak langsung terhubung ke koridor utama, lalu terpaksa memutar panjang hingga `7.849,65 m` (`85 hops`).
 
 ---
 
